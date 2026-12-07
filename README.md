@@ -4,8 +4,8 @@
 
 ## 🌱 Now
 
-- 🏗️ **Learning system architecture design**: how to build software that scales, stays reliable, and is still easy to change
-- 🤖 **Building AI-powered products**: turning AI into features people actually use, including RAG systems
+- 🏗️ **Learning system architecture design**: building software that scales, stays reliable, and is still easy to change
+- 🤖 **Building AI-powered products**
 - 🔎 **Always**: trying to solve real problems
 
 ## 🛠️ What I work with
@@ -39,6 +39,6 @@
 
 ## 🤝 Let's work together
 
-I'm looking to collaborate on projects that solve real problems. Open an issue or reach out through GitHub.
+Looking to collaborate on projects that solve real problems. Open an issue or reach out through GitHub.
 
 ⚡ *Fun fact: cats are awesome.* 🐱
