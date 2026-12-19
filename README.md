@@ -1,11 +1,11 @@
 # Hey, I'm D'Angelo 👋
 
-**Developer who likes turning messy real-world problems into simple, working software.**
+**Developer who likes turning messy real-world problems into simple or maybe not simple 😹, working software.**
 
 ## 🌱 Now
 
 - 🏗️ **Learning system architecture design**: building software that scales, stays reliable, and is still easy to change
-- 🤖 **Building AI-powered products**
+- 🤖 **Building cool products**
 - 🔎 **Always**: trying to solve real problems
 
 ## 🛠️ What I work with
@@ -23,7 +23,7 @@
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 
-<details>
+<!-- <details>
 <summary><b>🚀 Earlier projects</b></summary>
 
 <br>
@@ -35,7 +35,7 @@
 - **[blog-posts](https://github.com/AngeloKwakye/blog-posts)**: a full-stack Laravel app with auth and CRUD
 - **[web3bounty](https://github.com/AngeloKwakye/web3bounty)**: a dApp for buying and collecting Pokémon with Web3 and Chainlink
 
-</details>
+</details> -->
 
 ## 🤝 Let's work together
 
